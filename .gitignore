@@ -1,0 +1,13 @@
+.DS_Store
+.env
+backend/.env.local
+backend/.vibe-trading-home/
+backend/.market-cache/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.venv/
+frontend/.vite/
+backend/.pytest_cache/
